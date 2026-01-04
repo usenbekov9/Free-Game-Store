@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>GameStore</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>GameStore</h1>
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="catalog.html">Каталог</a>
+    <a href="cart.html">Избранное (<span id="cart-count">0</span>)</a>
+    <a href="about.html">О нас</a>
+    <button onclick="toggleTheme()">🌗</button>
+  </nav>
+</header>
+
+<div style="padding:20px">
+  <input placeholder="Поиск..." oninput="searchGames(this.value)">
+
+  <select onchange="filterPlatform(this.value)">
+    <option value="">Все платформы</option>
+    <option value="pc">PC</option>
+    <option value="steam">Steam</option>
+    <option value="epic">Epic</option>
+  </select>
+
+  <select onchange="sortGames(this.value)">
+    <option value="">Сортировка</option>
+    <option value="asc">А → Я</option>
+    <option value="desc">Я → А</option>
+  </select>
+</div>
+
+<div id="games" class="games"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
