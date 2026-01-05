@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -56,9 +57,71 @@ nav a, nav button {
   width: 100%;
   border-radius: 8px;
 }
+.game a {
+  text-decoration: none;
+}
+
+.game a>button, .game button {
+  border-radius: 25PX;
+  /* background: blanchedalmond; */
+  background: rgba(77, 175, 217, 1);
+  color: white;
+
+}
 
 button, input, select {
   padding: 8px;
   cursor: pointer;
   margin: 5px;
+}
+.filter, .sort, .search {
+  border-radius: 25px;
+    /* background: blanchedalmond; */
+    background: rgba(77, 175, 217, 1);
+    color: white;
+
+
+}
+.inst {
+  text-align: center;
+  border-radius: 9px;
+  background-color: #ddd;
+  width: 20px;
+  height: 20px;
+  /* display: none; */
+}
+
+.insta {
+  display: flex;
+  gap: 5px;
+  /* text-decoration: none; */
+  
+  color: #f4f4f4;
+}
+.tema {
+  border-radius: 20px;
+  background: none;
+}
+.logo {
+  color: rgba(77, 175, 217, 1);
+  font-family: "Archivo Black", sans-serif;
+}
+.store {
+  color: #f4f4f4;
+}
+.hd-cont {
+  font-family: "Archivo Black", sans-serif;
+  font-size: 600;
+}
+.catalog {
+  color: rgba(77, 175, 217, 1);
+
+}
+.about {
+    color: rgba(77, 175, 217, 1);
+
+}
+.num {
+    color: rgba(77, 175, 217, 1);
+
 }

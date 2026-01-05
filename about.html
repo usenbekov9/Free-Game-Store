@@ -1,34 +1,37 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
   <meta charset="UTF-8">
   <title>О нас</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header>
-  <h1>GameStore</h1>
-  <nav>
-    <a href="index.html">Главная</a>
-    <a href="catalog.html">Каталог</a>
-    <a href="cart.html">Избранное</a>
-    <a href="about.html">О нас</a>
-    <button onclick="toggleTheme()">🌗</button>
-  </nav>
-</header>
+  <header class="hd-cont">
+    <h1 class="logo">Game<span class="store">Store</span></h1>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a class="catalog" href="catalog.html">Каталог</a>
+      <a href="cart.html">Избранное (<span class="num" id="cart-count">0</span>)</a>
+      <a class="about" href="about.html">О нас</a>
+      <button class="tema" onclick="toggleTheme()">🌗</button>
+    </nav>
+  </header>
 
-<div style="padding:20px">
-  <h2>О магазине</h2>
-  <p>
-    Учебный проект магазина компьютерных игр.  
-    Используются HTML, CSS, JavaScript, Fetch API и localStorage.
-  </p>
-  <p>Создатель Проекта: Usenbekov Adis.</p>
-  <a href="https://www.instagram.com/usenbekov.999?igsh=Mjk3M2J1dWVybjBm&utm_source=qr
-">@usenbekov.999</a>
-</div>
+  <div style="padding:20px">
+    <h2>О магазине</h2>
+    <p>
+      Учебный проект магазина компьютерных игр.
+      Используются HTML, CSS, JavaScript, Fetch API и localStorage.
+    </p>
+    <p>Создатель Проекта: Usenbekov Adis.</p>
+    <a class="insta" href="https://www.instagram.com/usenbekov.999?igsh=Mjk3M2J1dWVybjBm&utm_source=qr
+"><img class="inst" src="./inst.svg" alt="">@usenbekov.999</a>
+  </div>
 
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
+
 </html>

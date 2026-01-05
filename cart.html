@@ -1,27 +1,30 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
   <meta charset="UTF-8">
   <title>Корзина</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body onload="showCart()">
 
-<header>
-  <h1>GameStore</h1>
-  <nav>
-    <a href="index.html">Главная</a>
-    <a href="catalog.html">Каталог</a>
-    <a href="cart.html">Избранное (<span id="cart-count">0</span>)</a>
-    <a href="about.html">О нас</a>
-    <button onclick="toggleTheme()">🌗</button>
-  </nav>
-</header>
+  <header class="hd-cont">
+    <h1 class="logo">Game<span class="store">Store</span></h1>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a class="catalog" href="catalog.html">Каталог</a>
+      <a href="cart.html">Избранное (<span class="num" id="cart-count">0</span>)</a>
+      <a class="about" href="about.html">О нас</a>
+      <button class="tema" onclick="toggleTheme()">🌗</button>
+    </nav>
+  </header>
 
-<h2 style="padding:20px">Корзина</h2>
-<div id="cart" style="padding:20px"></div>
-<button onclick="clearCart()" style="margin:20px">Очистить</button>
+  <h2 style="padding:20px">Избранное</h2>
+  <div id="cart" style="padding:20px"></div>
+  <button onclick="clearCart()" style="margin:20px">Очистить</button>
 
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
+
 </html>

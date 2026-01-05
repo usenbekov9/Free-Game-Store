@@ -7,6 +7,7 @@ async function loadGames() {
     const response = await fetch(
       "https://corsproxy.io/?https://www.gamerpower.com/api/giveaways"
     );
+    console.log(response);
     allGames = await response.json();
     renderGames(allGames);
     updateCartCount();

@@ -7,33 +7,33 @@
 </head>
 <body>
 
-<header>
-  <h1>GameStore</h1>
+<header class="hd-cont">
+  <h1 class="logo">Game<span class="store">Store</span></h1>
+  <div style="padding:20px">
+    <input class="search" placeholder="Поиск..." oninput="searchGames(this.value)">
+  
+    <select class="filter" onchange="filterPlatform(this.value)">
+      <option value="">Все платформы</option>
+      <option value="pc">PC</option>
+      <option value="steam">Steam</option>
+      <option value="epic">Epic</option>
+    </select>
+  
+    <select class="sort" onchange="sortGames(this.value)">
+      <option value="">Сортировка</option>
+      <option value="asc">А → Я</option>
+      <option value="desc">Я → А</option>
+    </select>
+  </div>
   <nav>
     <a href="index.html">Главная</a>
-    <a href="catalog.html">Каталог</a>
-    <a href="cart.html">Избранное (<span id="cart-count">0</span>)</a>
-    <a href="about.html">О нас</a>
-    <button onclick="toggleTheme()">🌗</button>
+    <a class="catalog" href="catalog.html">Каталог</a>
+    <a href="cart.html">Избранное (<span class="num" id="cart-count">0</span>)</a>
+    <a class="about" href="about.html">О нас</a>
+    <button class="tema" onclick="toggleTheme()">🌗</button>
   </nav>
 </header>
 
-<div style="padding:20px">
-  <input placeholder="Поиск..." oninput="searchGames(this.value)">
-
-  <select onchange="filterPlatform(this.value)">
-    <option value="">Все платформы</option>
-    <option value="pc">PC</option>
-    <option value="steam">Steam</option>
-    <option value="epic">Epic</option>
-  </select>
-
-  <select onchange="sortGames(this.value)">
-    <option value="">Сортировка</option>
-    <option value="asc">А → Я</option>
-    <option value="desc">Я → А</option>
-  </select>
-</div>
 
 <div id="games" class="games"></div>
 
